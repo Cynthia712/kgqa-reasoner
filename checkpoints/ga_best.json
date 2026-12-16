@@ -1,0 +1,20 @@
+{
+ "fitness": 0.7424,
+ "weights": {
+  "starred_actors": 0.9001179649983663,
+  "has_tags": 0.7797354554919353,
+  "written_by": 0.7258384847334812,
+  "release_year": 0.7184592541941293,
+  "directed_by": 1.2854575480220967,
+  "has_genre": 1.3927520855515205,
+  "in_language": 0.681634454623662,
+  "has_imdb_rating": 1.0121722327861367,
+  "has_imdb_votes": 1.776446511378177
+ },
+ "lambda_retr": 0.6187071699143905,
+ "conf_thr": 0.2,
+ "min_coverage": 0.8824006219300711,
+ "gens": 20,
+ "pop": 14,
+ "dev_per_hop": 150
+}

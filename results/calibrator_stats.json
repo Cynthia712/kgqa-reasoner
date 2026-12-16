@@ -1,0 +1,23 @@
+{
+ "per_hop": {
+  "1-hop": {
+   "samples": 3247,
+   "pos_rate": 0.413,
+   "cover_rate": 0.853
+  },
+  "2-hop": {
+   "samples": 5621,
+   "pos_rate": 0.154,
+   "cover_rate": 0.722
+  },
+  "3-hop": {
+   "samples": 9034,
+   "pos_rate": 0.118,
+   "cover_rate": 0.674
+  }
+ },
+ "temperature": 0.9,
+ "dev_nll": 0.3874,
+ "train_samples": 17902,
+ "dev_samples": 5145
+}

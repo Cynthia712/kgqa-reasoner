@@ -1,0 +1,134 @@
+[
+ {
+  "hop": "1-hop",
+  "method": "greedy",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.87,
+  "hits_contains": 0.91,
+  "empty_rate": 0.09,
+  "avg_nodes": 1.6,
+  "avg_latency_ms": 0.01550436019897461
+ },
+ {
+  "hop": "1-hop",
+  "method": "beam",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.87,
+  "hits_contains": 0.91,
+  "empty_rate": 0.0,
+  "avg_nodes": 546.89,
+  "avg_latency_ms": 2.810084819793701
+ },
+ {
+  "hop": "1-hop",
+  "method": "astar",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.87,
+  "hits_contains": 0.91,
+  "empty_rate": 0.09,
+  "avg_nodes": 2.6,
+  "avg_latency_ms": 0.01690387725830078
+ },
+ {
+  "hop": "1-hop",
+  "method": "mcts",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.85,
+  "hits_contains": 0.91,
+  "empty_rate": 0.0,
+  "avg_nodes": 92.0,
+  "avg_latency_ms": 0.7517051696777344
+ },
+ {
+  "hop": "2-hop",
+  "method": "greedy",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.41,
+  "hits_contains": 0.6,
+  "empty_rate": 0.2,
+  "avg_nodes": 35.85,
+  "avg_latency_ms": 0.08032798767089844
+ },
+ {
+  "hop": "2-hop",
+  "method": "beam",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.44,
+  "hits_contains": 0.66,
+  "empty_rate": 0.0,
+  "avg_nodes": 877.58,
+  "avg_latency_ms": 5.064249038696289
+ },
+ {
+  "hop": "2-hop",
+  "method": "astar",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.5,
+  "hits_contains": 0.52,
+  "empty_rate": 0.02,
+  "avg_nodes": 42.71,
+  "avg_latency_ms": 0.2992558479309082
+ },
+ {
+  "hop": "2-hop",
+  "method": "mcts",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.48,
+  "hits_contains": 0.53,
+  "empty_rate": 0.0,
+  "avg_nodes": 170.87,
+  "avg_latency_ms": 1.473395824432373
+ },
+ {
+  "hop": "3-hop",
+  "method": "greedy",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.11,
+  "hits_contains": 0.24,
+  "empty_rate": 0.17,
+  "avg_nodes": 531.14,
+  "avg_latency_ms": 1.967177391052246
+ },
+ {
+  "hop": "3-hop",
+  "method": "beam",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.12,
+  "hits_contains": 0.51,
+  "empty_rate": 0.0,
+  "avg_nodes": 644.8,
+  "avg_latency_ms": 3.4799861907958984
+ },
+ {
+  "hop": "3-hop",
+  "method": "astar",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.27,
+  "hits_contains": 0.54,
+  "empty_rate": 0.03,
+  "avg_nodes": 399.8,
+  "avg_latency_ms": 2.881007194519043
+ },
+ {
+  "hop": "3-hop",
+  "method": "mcts",
+  "split": "test",
+  "n": 100,
+  "hits_exact": 0.12,
+  "hits_contains": 0.38,
+  "empty_rate": 0.08,
+  "avg_nodes": 268.08,
+  "avg_latency_ms": 20.939674377441406
+ }
+]

@@ -1,0 +1,13 @@
+# 数据集与缓存（体积约 70 MB，用 python scripts/download_data.py 重新生成）
+data/**
+!data/README.md
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini

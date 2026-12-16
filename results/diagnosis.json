@@ -1,0 +1,35 @@
+{
+ "1-hop": {
+  "n": 300,
+  "coverage": 0.9,
+  "selective_exact": 0.963,
+  "severe_hallucination_rate": 0.0,
+  "causes": {
+   "答案集合不完整/超集（边界不一致）": 10,
+   "拒答": 30
+  }
+ },
+ "2-hop": {
+  "n": 300,
+  "coverage": 0.9733,
+  "selective_exact": 0.7123,
+  "severe_hallucination_rate": 0.0753,
+  "causes": {
+   "路径排序错（候选中有正确链但未排到第一）": 4,
+   "答案集合不完整/超集（边界不一致）": 74,
+   "候选链空间缺失（未生成正确路径）": 6,
+   "拒答": 8
+  }
+ },
+ "3-hop": {
+  "n": 300,
+  "coverage": 1.0,
+  "selective_exact": 0.6567,
+  "severe_hallucination_rate": 0.0667,
+  "causes": {
+   "答案集合不完整/超集（边界不一致）": 82,
+   "候选链空间缺失（未生成正确路径）": 19,
+   "路径排序错（候选中有正确链但未排到第一）": 2
+  }
+ }
+}

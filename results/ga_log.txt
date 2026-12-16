@@ -1,0 +1,24 @@
+gen 01  best=0.7383  mean=0.6685  (9s)
+gen 02  best=0.7383  mean=0.7015  (16s)
+gen 03  best=0.7400  mean=0.7279  (24s)
+gen 04  best=0.7423  mean=0.7313  (32s)
+gen 05  best=0.7423  mean=0.7377  (41s)
+gen 06  best=0.7424  mean=0.7393  (51s)
+gen 07  best=0.7424  mean=0.7383  (61s)
+gen 08  best=0.7424  mean=0.7400  (70s)
+gen 09  best=0.7424  mean=0.7415  (78s)
+gen 10  best=0.7424  mean=0.7396  (86s)
+gen 11  best=0.7424  mean=0.7405  (94s)
+gen 12  best=0.7424  mean=0.7409  (102s)
+gen 13  best=0.7424  mean=0.7407  (110s)
+gen 14  best=0.7424  mean=0.7416  (118s)
+gen 15  best=0.7424  mean=0.7414  (125s)
+gen 16  best=0.7424  mean=0.7414  (133s)
+gen 17  best=0.7424  mean=0.7391  (140s)
+gen 18  best=0.7424  mean=0.7400  (148s)
+gen 19  best=0.7424  mean=0.7393  (156s)
+gen 20  best=0.7424  mean=0.7409  (164s)
+最优适应度 0.7424
+最优权重 {'starred_actors': 0.9, 'has_tags': 0.78, 'written_by': 0.726, 'release_year': 0.718, 'directed_by': 1.285, 'has_genre': 1.393, 'in_language': 0.682, 'has_imdb_rating': 1.012, 'has_imdb_votes': 1.776}
+λ=0.619 τ=0.200 θ=0.882
+已保存 C:\Users\谢欣妍\Doubao\chats\2026-12-16\new-chat\kgqa-reasoner\checkpoints\ga_best.json

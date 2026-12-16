@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MetaQA 多跳推理系统 · 谢欣妍</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="dot"></span>
+    <h1>知识图谱多跳推理系统 <em>KGQA Reasoner</em></h1>
+  </div>
+  <p class="sub">检索增强 + 路径校准 + 证据门控的混合推理 · MetaQA（电影领域知识图谱）</p>
+</header>
+
+<main>
+  <section class="panel query">
+    <label for="q">输入问题（实体写在 [ ] 中，例如 <code>who acted in the films directed by the director of [Ivan's Childhood]</code>）</label>
+    <div class="row">
+      <input id="q" type="text" placeholder="the films that share directors with the film [X] were in which languages" autocomplete="off">
+      <button id="go">推理</button>
+    </div>
+    <div class="row small">
+      <span>推理模式</span>
+      <select id="mode">
+        <option value="harp" selected>HARP（本文方法：校准+检索+拒答）</option>
+        <option value="retr">仅检索增强</option>
+        <option value="calib">仅特征校准</option>
+        <option value="astar">A* 启发式搜索</option>
+        <option value="beam">Beam Search</option>
+        <option value="greedy">贪心链</option>
+        <option value="mcts">MCTS</option>
+      </select>
+      <span id="latency" class="latency"></span>
+    </div>
+    <div class="examples" id="examples"></div>
+  </section>
+
+  <section class="grid">
+    <div class="panel answer">
+      <h2>答案</h2>
+      <div id="verdict" class="verdict">等待提问</div>
+      <div id="confidence" class="conf hidden">
+        <div class="bar"><i></i></div>
+        <span class="conftext"></span>
+      </div>
+      <ul id="entities" class="entities"></ul>
+      <p id="reason" class="reason"></p>
+    </div>
+
+    <div class="panel trace">
+      <h2>推理路径</h2>
+      <div id="path" class="path"><span class="muted">—</span></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="panel">
+      <h2>实体链接与关系线索</h2>
+      <div id="head" class="head"></div>
+      <div id="cues" class="cues"></div>
+    </div>
+
+    <div class="panel">
+      <h2>候选路径对比（前 6 条）</h2>
+      <table class="cands">
+        <thead><tr><th>路径</th><th>融合分</th><th>检索支持</th><th>答案数</th><th>示例答案</th></tr></thead>
+        <tbody id="candbody"><tr><td colspan="5" class="muted">—</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel stats">
+    <h2>系统状态</h2>
+    <div id="stats" class="statsgrid"></div>
+  </section>
+</main>
+
+<footer>数学与信息学院（软件学院）· 软件工程 · 谢欣妍 · 202425220823 · 人工智能课程期末项目</footer>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
