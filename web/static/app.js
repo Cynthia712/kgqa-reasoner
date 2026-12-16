@@ -123,3 +123,37 @@ $("#q").addEventListener("keydown", (e) => { if (e.key === "Enter") ask(); });
 $("#mode").onchange = () => { if ($("#q").value.trim()) ask(); };
 loadExamples();
 loadStats();
+
+/* 自动演示模式：浏览器打开 http://127.0.0.1:5000/?demo=1 即自动逐题演示，用于录屏 */
+const DEMO_SEQ = [
+  { q: "what films did [Michelle Trachtenberg] star in", hold: 6000 },
+  { q: "which person directed the movies starred by [John Krasinski]", hold: 6500 },
+  { q: "the films that share directors with the film [Catch Me If You Can] were in which languages", hold: 9000 },
+  { q: "who starred movies for the director of [Written on the Wind]", hold: 9000 },
+  { q: "who directed [The Nonexistent Movie Of Atlantis]", hold: 7000 },
+];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function typeInto(el, text) {
+  el.value = "";
+  for (const ch of text) { el.value += ch; await sleep(20); }
+}
+
+async function runDemo() {
+  const waitMs = parseInt(new URLSearchParams(location.search).get("wait") || "2000", 10);
+  await sleep(waitMs);
+  for (const step of DEMO_SEQ) {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    $("#q").focus();
+    await typeInto($("#q"), step.q);
+    await sleep(400);
+    await ask();
+    await sleep(600);
+    const grid = document.querySelector("section.grid");
+    if (grid) grid.scrollIntoView({ block: "start", behavior: "smooth" });
+    await sleep(step.hold);
+  }
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+if (new URLSearchParams(location.search).has("demo")) runDemo();
