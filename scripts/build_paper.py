@@ -27,8 +27,8 @@ SID = "202425220823"
 COLLEGE = "数学与信息学院（软件学院）"
 MAJOR = "软件工程"
 TEACHER = "王美华  副教授"
-GITHUB = "https://github.com/xxx/kgqa-reasoner"
-JOURNAL = "计算机工程与应用"
+GITHUB = "https://github.com/Cynthia712/kgqa-reasoner"
+JOURNAL = "暂不投稿（课程报告）"
 DATE = "2027 年 1 月"
 
 M_CN = {"greedy": "贪心链（Greedy）", "beam": "Beam Search", "astar": "A* 启发式搜索",
